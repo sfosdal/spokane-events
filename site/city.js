@@ -253,7 +253,7 @@
       cssVar: '--v-avista',
       color: '#cd86ea',
       url: 'https://www.milb.com/spokane/schedule',
-      icon: 'marks/venues/milb.com.png',
+      icon: 'marks/venues/spokane.svg',
       tm: { id: 'ZFr9jZekdv', match: 'avista', fallbackUrl: 'https://www.milb.com/spokane/schedule', exclude: /parking/i },
       alias: /avista stadium/i,
     },
