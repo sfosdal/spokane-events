@@ -1746,6 +1746,19 @@
    "time": "19:00:00",
    "url": "https://spokanetribecasino.com/spokane-live/",
    "type": "concert"
+  },
+  {
+   "venue": "McCarthey Athletic Center",
+   "title": "Gonzaga vs Eastern Oregon Mountaineers",
+   "date": "2026-12-02",
+   "time": "19:00:00",
+   "url": "https://gozags.com/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "CBSSN"
+    ]
+   }
   }
  ]
 }
