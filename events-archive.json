@@ -1759,6 +1759,22 @@
      "CBSSN"
     ]
    }
+  },
+  {
+   "venue": "Northern Quest",
+   "title": "Cirque Musica Holiday Wonderland",
+   "date": "2026-12-03",
+   "time": "19:30:00",
+   "url": "https://www.northernquest.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Knitting Factory",
+   "title": "Atliens - Destruction of a Ufo Tour",
+   "date": "2026-12-03",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/atliens-destruction-of-a-ufo-tour-spokane-washington-12-03-2026/event/1E0064F4C1C1C45B",
+   "type": "concert"
   }
  ]
 }
