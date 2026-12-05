@@ -1775,6 +1775,14 @@
    "time": "20:00:00",
    "url": "https://www.ticketmaster.com/atliens-destruction-of-a-ufo-tour-spokane-washington-12-03-2026/event/1E0064F4C1C1C45B",
    "type": "concert"
+  },
+  {
+   "venue": "Spokane Arena",
+   "title": "Spokane Chiefs vs. Vancouver Giants",
+   "date": "2026-12-04",
+   "time": "19:05:00",
+   "url": "https://www.spokanearena.com/events",
+   "type": "sports"
   }
  ]
 }
