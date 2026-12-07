@@ -1807,6 +1807,28 @@
    "time": "20:00:00",
    "url": "https://www.universe.com/events/r-b-only-live-spokane-wa-tickets-H687B4?ref=ticketmaster",
    "type": "concert"
+  },
+  {
+   "venue": "First Interstate Center for the Arts",
+   "title": "The Who's Tommy (Touring) - Age Recommendation: Ages 16 and older",
+   "date": "2026-12-06",
+   "time": "13:00:00",
+   "url": "https://firstinterstatecenter.org/events/upcoming-events/",
+   "type": "arts"
+  },
+  {
+   "venue": "Knitting Factory",
+   "title": "Yaelokre, Ben Caplan",
+   "date": "2026-12-06",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/yaelokre-ben-caplan-knitting-factory-spokane-tickets/14197544",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-06T00:08:35.082Z",
+    "from": 32.86
+   }
   }
  ]
 }
