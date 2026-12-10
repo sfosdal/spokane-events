@@ -1829,6 +1829,27 @@
     "checked": "2026-12-06T00:08:35.082Z",
     "from": 32.86
    }
+  },
+  {
+   "venue": "McCarthey Athletic Center",
+   "title": "Gonzaga vs Incarnate Word Cardinals",
+   "date": "2026-12-09",
+   "time": "18:00:00",
+   "url": "https://gozags.com/tickets",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "CW"
+    ]
+   }
+  },
+  {
+   "venue": "Spokane Arena",
+   "title": "Spokane Chiefs vs. Calgary Hitmen",
+   "date": "2026-12-09",
+   "time": "19:05:00",
+   "url": "https://www.spokanearena.com/events",
+   "type": "sports"
   }
  ]
 }
