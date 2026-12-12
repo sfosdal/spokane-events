@@ -1866,6 +1866,20 @@
    "time": "20:00:00",
    "url": "https://bingcrosbytheater.evenue.net/events/BCTBR",
    "type": "arts"
+  },
+  {
+   "venue": "Knitting Factory",
+   "title": "Moontricks",
+   "date": "2026-12-11",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/moontricks-spokane-washington-12-11-2026/event/1E00655E93353623",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:38:17.352Z",
+    "from": 33
+   }
   }
  ]
 }
