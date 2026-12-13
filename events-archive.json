@@ -1880,6 +1880,27 @@
     "checked": "2026-12-10T01:38:17.352Z",
     "from": 33
    }
+  },
+  {
+   "venue": "First Interstate Center for the Arts",
+   "title": "Mannheim Steamroller Christmas",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://firstinterstatecenter.org/events/upcoming-events/",
+   "type": "concert"
+  },
+  {
+   "venue": "Knitting Factory",
+   "title": "Bingo Loco: Name That Song (12/12)",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/bingo-loco-name-that-song-knitting-factory-spokane-tickets/14342604",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-12T17:16:02.059Z",
+    "from": 41.61
+   }
   }
  ]
 }
