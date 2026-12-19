@@ -1901,6 +1901,20 @@
     "checked": "2026-12-12T17:16:02.059Z",
     "from": 41.61
    }
+  },
+  {
+   "venue": "Knitting Factory",
+   "title": "Hell's Belles - Highway to Hell's Belles",
+   "date": "2026-12-18",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/hells-belles-highway-to-hells-belles-spokane-washington-12-18-2026/event/1E0064C10D35DD02",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T08:07:17.103Z",
+    "from": 27.85
+   }
   }
  ]
 }
